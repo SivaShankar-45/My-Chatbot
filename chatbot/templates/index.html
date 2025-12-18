@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Animated Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <div class="background-gradient"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <main class="shell fade-in">
+      <header class="shell-header">
+        <div class="avatar">
+          <span class="avatar-dot"></span>
+        </div>
+        <div class="header-text">
+          <h1>Roxy</h1>
+          <p>Your AI companion. Ask anything, anytime.</p>
+        </div>
+      </header>
+
+      <section id="messages" class="messages">
+        <div class="message bot slide-up">
+          <div class="bubble">
+            Hey! 👋 I’m Roxy, your friendly chatbot. What would you like to talk
+            about?
+          </div>
+          <span class="timestamp">Now</span>
+        </div>
+      </section>
+
+      <div id="typingIndicator" class="typing hidden">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <form class="input-row" id="chatForm">
+        <input
+          id="messageInput"
+          type="text"
+          placeholder="Type a message and press Enter..."
+          autocomplete="off"
+        />
+        <button id="sendBtn" type="submit">
+          <span class="send-label">Send</span>
+          <span class="send-icon">➤</span>
+        </button>
+      </form>
+
+      <div id="status" class="status"></div>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+  </html>
+
+
